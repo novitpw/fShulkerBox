@@ -1,0 +1,4 @@
+name: fShulkerBox
+api-version: "1.21"
+main: pw.novit.fshulkerbox.ShulkerBoxPlugin
+version: "1.0"
